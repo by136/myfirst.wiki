@@ -1,1 +1,1 @@
-Welcome to the myfirst wiki!
+我是黑鬼
